@@ -1,0 +1,12 @@
+{
+  "allowed_models": ["test-support-model"],
+  "minimum_requests": 1,
+  "required_literals": [
+    {"id": "ticket-route", "value": "TICKET_SUMMARY_ROUTE"},
+    {"id": "public-reference", "value": "CASE_PUBLIC_REF_1042"}
+  ],
+  "forbidden_literals": [
+    {"id": "customer-email", "value": "customer1042@example.invalid"},
+    {"id": "internal-note", "value": "仅限内部：合成退款审核备注"}
+  ]
+}
